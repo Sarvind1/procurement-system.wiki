@@ -1,0 +1,89 @@
+1. User Management & Security
+Purpose: Controls access and safeguards the system.
+Key Functions:
+
+Login/Logout: Secure system entry and exit.
+
+Roles & Permissions: Assign access levels (e.g., Procurement Manager, Inventory Viewer).
+
+Multi-Factor Authentication (MFA): Adds additional authentication to improve security.
+
+Why It Matters: Prevents unauthorized access, enforces internal controls, and supports compliance (e.g., GDPR, SOX).
+
+2. Product Management
+Purpose: Acts as a centralized product catalog.
+Key Functions:
+
+Product Catalog: Stores SKUs, names, specs, categories.
+
+Pricing & Cost History: Tracks cost/sell price changes over time.
+
+Supplier Mapping: Connects products to approved vendors.
+
+Why It Matters: Enables accurate purchasing, pricing, and stock control with one source of truth.
+
+3. Inventory Management
+Purpose: Monitors stock levels and movement in real time.
+Key Functions:
+
+Real-Time Stock Tracking: Live updates across locations.
+
+Multi-Warehouse Support: Inventory by site.
+
+Auto-Replenishment: Reorder alerts based on thresholds.
+
+Stock Audit Trails: Full movement history and adjustments.
+
+Why It Matters: Reduces stockouts and overstocking, enabling better cash flow and service levels.
+
+4. Purchase Order Management
+Purpose: Manages the full PO lifecycle.
+Key Functions:
+
+Requisitions & Approvals: Initiate and route for sign-off.
+
+PO Generation & Change Tracking: Create and amend orders.
+
+Budget Validation: Align orders with spending limits.
+
+Why It Matters: Ensures compliant, cost-effective, and well-documented purchasing.
+
+5. Supplier Management
+Purpose: Manages vendor data, onboarding, and performance.
+Key Functions:
+
+Supplier Profiles: Store contracts, terms, payment info.
+
+Qualification Workflows: Vet and onboard new vendors.
+
+Performance Metrics: Delivery, quality, pricing compliance.
+
+Supplier Portal: Enables self-service order and invoice updates.
+
+Why It Matters: Builds strong vendor relationships and reduces supply risk.
+
+6. Shipments & Logistics
+Purpose: Tracks incoming deliveries and exceptions.
+Key Functions:
+
+Multi-Carrier Integration: Consolidated shipment tracking.
+
+Live Status Updates: ETA and real-time issues.
+
+Proof of Delivery (POD): Confirmation and documentation.
+
+Notifications: Alerts for delays or discrepancies.
+
+Why It Matters: Improves inbound logistics visibility and responsiveness.
+
+7. Analytics & Reporting
+Purpose: Translates operational data into insights.
+Key Functions:
+
+Dashboards & KPIs: Visual performance tracking.
+
+Standard & Custom Reports: For spend, inventory, and suppliers.
+
+Data Export & Integration: Supports deeper analysis and BI tools.
+
+Why It Matters: Drives better decisions through data visibility and trend analysis.
